@@ -1,0 +1,21 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "node16",
+    "moduleResolution": "node16",
+    "target": "es2020",
+    "lib": ["es2020"],
+    "rootDir": ".",
+    "outDir": ".tmp-testbuild",
+    "noEmit": false,
+    "jsx": "react-native",
+    "esModuleInterop": true,
+    "types": ["node"]
+  },
+  "include": [
+    "src/utils/scoring.ts",
+    "src/data/additives.ts",
+    "src/types/index.ts",
+    "tests/**/*.ts"
+  ]
+}
